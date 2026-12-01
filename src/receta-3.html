@@ -26,7 +26,25 @@
             <header class="receta-header">
                 <h2>Hamburguesa Gourmet</h2>
                 <figure>
-                <img src="img/hamburguesa-gourmet.jpg" alt="Hamburguesa gourmet con queso fundido, tocino y tomate en un pan artesanal de sésamo." class="receta-image">
+                <picture>
+                    <source
+                    media="(max-width: 480px)"
+                    type="image/webp"
+                    srcset="img/hamburguesa-gourmet.jpg?as=webp&width=480"
+                    >
+                    <source
+                    media="(min-width: 481px)"
+                    type="image/webp"
+                    srcset="img/hamburguesa-gourmet.jpg?as=webp&width=960"
+                    >
+                    <img
+                    class="receta-image"
+                    src="img/hamburguesa-gourmet.jpg?as=webp&width=960"
+                    alt="Hamburguesa gourmet con queso fundido, tocino y tomate en un pan artesanal de sésamo."
+                    fetchpriority="high"
+                    decoding="sync"
+                    >
+                </picture>
                 <figcaption>Receta tradicional de hamburguesa gourmet con queso fundido y carne jugosa.</figcaption>
                 </figure>
             </header>

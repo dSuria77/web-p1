@@ -26,7 +26,25 @@
             <header class="receta-header">
                 <h2>Café Expreso Perfecto</h2>
                 <figure>
-                <img src="img/cade-expreso.jpg" alt="Taza de café expreso con espuma perfecta sobre un plato rústico en una mesa de madera." class="receta-image">
+               <picture>
+                    <source
+                    media="(max-width: 480px)"
+                    type="image/webp"
+                    srcset="img/cade-expreso.jpg?as=webp&width=480"
+                    >
+                    <source
+                    media="(min-width: 481px)"
+                    type="image/webp"
+                    srcset="img/cade-expreso.jpg?as=webp&width=960"
+                    >
+                    <img
+                    class="receta-image"
+                    src="img/cade-expreso.jpg?as=webp&width=960"
+                    alt="Taza de café expreso con espuma perfecta sobre un plato rústico en una mesa de madera."
+                    fetchpriority="high"
+                    decoding="sync"
+                    >
+                </picture>
                 <figcaption>Receta tradicional de café expreso con crema perfecta y aroma intenso.</figcaption>
                 </figure>
             </header>
