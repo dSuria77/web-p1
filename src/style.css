@@ -161,6 +161,15 @@ color: #2c3e50;
 margin-bottom: 10px;
 }
 
+.tarjeta .tarjeta-img {
+    clip-path: polygon(50% 0%, 100% 0%, 100% 0%, 100% 50%, 100% 100%, 50% 100%, 0% 100%, 0% 50%, 0% 0%, 0% 0%);
+    transition: clip-path 0.5s ease-out;
+}
+
+.tarjeta .tarjeta-img:hover {
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
 /*Recetas*/
 .receta-header {
 margin-bottom: 30px;
