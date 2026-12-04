@@ -67,8 +67,8 @@ font-weight: bold;
 }
 
 nav a:hover {
-color: #d9383a;
-text-decoration: none;
+color: #f80308;
+/* text-decoration: none; */
 }
 
 /*Main*/
@@ -110,7 +110,7 @@ color: #ffffff;
 
 .hero p {
 font-size: 18px;
-color: #7f8c8d;
+color: #191919;
 max-width: 600px;
 margin: 0 auto 25px auto;
 transition: color 0.8s ease-out;
